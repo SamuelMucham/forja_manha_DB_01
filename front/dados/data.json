@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "nome":"relogio de ponteiro", 
+        "descricao": "ver apenas o horario",
+        "preco": 50.0,
+        "imagem": "../imagens/relogioponteiro.webp"
+    },
+    {
+        "id": 2,
+        "nome": "smartwatch",
+        "descricao": "relogio com celular",
+        "preco": 100.0,
+        "imagem": "../imagens/relogiodigital.jpg"
+    },
+     {
+        "id": 3,
+        "nome":"relogio de bolso", 
+        "descricao": "relogio pequeno para carregar no bolso",
+        "preco": 50.0,
+        "imagem": "../imagens/bolso.webp"
+    },
+    {
+        "id": 4,
+        "nome": "relogio casio",
+        "descricao": "relogio que tem uma marca famosa",
+        "preco": 100.0,
+        "imagem": "../imagens/casio.webp"
+    },
+     {
+        "id": 5,
+        "nome":"relogio de ponteiro parede", 
+        "descricao": "para ver o horario na parede",
+        "preco": 50.0,
+        "imagem": "../imagens/parede.webp"
+    },
+    {
+        "id": 6,
+        "nome": "relogio de luxo",
+        "descricao": "relogio para usar em ",
+        "preco": 550.0,
+        "imagem": "../imagens/luxo.jpg"
+    },
+     {
+        "id": 7,
+        "nome":"relogio digital esportivo", 
+        "descricao": "relogio pensado em pressoas que fazem esportes",
+        "preco": 150.0,
+        "imagem": "../imagens/digital esportivo.webp"
+    },
+    {
+        "id": 8,
+        "nome": "relogio omega",
+        "descricao": "relogio com luxividade",
+        "preco": 13.083,
+        "imagem": "../imagens/omega.avif"
+    },
+     {
+        "id": 9,
+        "nome":"relogio patek phillippe", 
+        "descricao": "relogio que entrega luxo",
+        "preco": 92.540,
+        "imagem": "../imagens/patek phillip.avif"
+    },
+    {
+        "id": 10,
+        "nome": "rolex",
+        "descricao": "relogio que entrega uxo",
+        "preco": 54.158,
+        "imagem": "../imagens/rrolex-Main.avif"
+    }
+]
