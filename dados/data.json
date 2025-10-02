@@ -4,7 +4,7 @@
         "nome":"relogio de ponteiro", 
         "descricao": "ver apenas o horario",
         "preco": 50.0,
-        "imagem": "../imagens/relogioponteiro.webp"
+        "imagem": "../imagens/ponteiro.avif"
     },
     {
         "id": 2,
@@ -18,35 +18,35 @@
         "nome":"relogio de bolso", 
         "descricao": "relogio pequeno para carregar no bolso",
         "preco": 50.0,
-        "imagem": "../imagens/bolso.webp"
+        "imagem": "../imagens/relogiodebolso.webp"
     },
     {
         "id": 4,
         "nome": "relogio casio",
         "descricao": "relogio que tem uma marca famosa",
         "preco": 100.0,
-        "imagem": "../imagens/casio.webp"
+        "imagem": "../imagens/Casio-AE1200WHUB-8AV10.png"
     },
      {
         "id": 5,
         "nome":"relogio de ponteiro parede", 
         "descricao": "para ver o horario na parede",
         "preco": 50.0,
-        "imagem": "../imagens/parede.webp"
+        "imagem": "../imagens/D_NQ_NP_719874-MLU69866329619_062023-O.webp"
     },
     {
         "id": 6,
         "nome": "relogio de luxo",
         "descricao": "relogio para usar em ",
         "preco": 550.0,
-        "imagem": "../imagens/luxo.jpg"
+        "imagem": "../imagens/luxo.webp"
     },
      {
         "id": 7,
         "nome":"relogio digital esportivo", 
         "descricao": "relogio pensado em pressoas que fazem esportes",
         "preco": 150.0,
-        "imagem": "../imagens/digital esportivo.webp"
+        "imagem": "../imagens/419a-XwVXcL._SY900_.jpg"
     },
     {
         "id": 8,
@@ -67,6 +67,6 @@
         "nome": "rolex",
         "descricao": "relogio que entrega uxo",
         "preco": 54.158,
-        "imagem": "../imagens/rrolex-Main.avif"
+        "imagem": "../imagens/rolex-Main.avif"
     }
 ]
